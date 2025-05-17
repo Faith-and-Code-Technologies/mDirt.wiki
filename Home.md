@@ -13,6 +13,7 @@
 ## 📚 Wiki Contents
 
 Explore the wiki using the links below:
+###### _These are currently placeholders and will be implemented in the future!_
 
 ### 🧰 Getting Started
 - [Installation Guide](Installation)
