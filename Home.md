@@ -6,7 +6,7 @@
 
 ## 🚀 Current Version
 **v3.0 (In Development)**  
-> Includes: Custom Structures, Enchantments, File Editor, Auto Updater, Major Backend Rewrites & more!
+> Includes: Custom Structures, Equipment, Auto Updater, Major Backend Rewrites & more!
 
 ---
 
@@ -28,7 +28,7 @@ Explore the wiki using the links below:
 * [Recipe Generator](Recipe-Generator)
 * [Painting Generator](Painting-Generator)
 * [Structure Generator](Structure-Generator)
-* [Enchantment Generator](Enchantment-Generator)
+* [Equipment Generator](Enchantment-Generator)
 * [Deploy a Project](Deploy-Project)
 
 ### 💬 Community & Support
