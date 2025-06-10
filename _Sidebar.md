@@ -1,7 +1,7 @@
 # 📚 mDirt Documentation
 
 ## 🧰 Getting Started
-- [Installation Guide](Installation)
+* [Installation Guide](Installation)
 * [Getting Started](Getting-Started)
 * [Deploy a Project](Deploy-Project)
 
