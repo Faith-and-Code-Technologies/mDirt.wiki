@@ -3,6 +3,7 @@
 ## 🧰 Getting Started
 - [Installation Guide](Installation)
 * [Getting Started](Getting-Started)
+* [Deploy a Project](Deploy-Project)
 
 ## 🔧 Core Features
 * [Block Generator](Block-Generator)
@@ -11,7 +12,6 @@
 * [Painting Generator](Painting-Generator)
 * [Structure Generator](Structure-Generator)
 * [Equipment Generator](Equipment-Generator)
-* [Deploy a Project](Deploy-Project)
 
 ## 💬 Community & Support
 - [What is mDirt?](About)
