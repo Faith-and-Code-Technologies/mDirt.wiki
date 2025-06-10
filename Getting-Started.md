@@ -1,5 +1,5 @@
 # Getting Started
-Welcome to **mDirt**! This guide walks you through creating your first Miencraft datapack using mDirt's simple GUI.
+Welcome to **mDirt**! This guide walks you through creating your first Minecraft datapack using mDirt's simple GUI.
 
 ## 1. Launch mDirt
 Open mDirt! Installation instructions can be found [here](Installation).
@@ -9,7 +9,7 @@ Open mDirt! Installation instructions can be found [here](Installation).
 2. Fill in the required fields:
     * **Name**: The display name of your datapack (e.g. `The Ruby Pack`)
     * **Namespace**: A short, no space, no uppercase identifier (e.g. `ruby_pack`)
-    * **Description**: A breif summary of what your pack adds (e.g. `A pack with Rubies and Ruby Armor!`)
+    * **Description**: A brief summary of what your pack adds (e.g. `A pack with Rubies and Ruby Armor!`)
     * **Author**: Your name or username (e.g. `jupiterdev`)
     * **Version**: The target Minecraft version (e.g. `1.21.4`)
 
@@ -38,6 +38,7 @@ Add any Elements you want in your pack! For a first pack, we recommend keeping i
     * `/function YOURNAMESPACE:give_items` to get custom items
     * `/function YOURNAMESPACE:give_paintings` to get custom paintings
     * `/function YOURNAMESPACE:give_equipment` to get custom equipment
+> Replace `YOURNAMESPACE` with the namespace you entered in your project setup
 
 ## Next Steps
-Check out the full documentation on each generator to learn more about them.
+Explore the documentation to learn more about each Element.
