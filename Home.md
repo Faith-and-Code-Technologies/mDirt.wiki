@@ -1,38 +1,41 @@
-# Welcome to **mDirt** 🌱
+# 🧱 Welcome to mDirt
 
-**mDirt** is a GUI-based Minecraft datapack and resource pack generator built with Python and PySide6. It’s designed to make complex Minecraft modding accessible and intuitive, while offering powerful features for advanced creators.
+**mDirt** is a powerful yet beginner-friendly tool that lets you create fully custom Minecraft datapacks — all through a visual GUI.  
+No coding required. No JSON headaches. Just build your ideas and export.
 
----
-
-## 🚀 Current Version
-**v3.0**  
-> Includes: Custom Structures, Equipment, Auto Updater, Major Backend Rewrites & more!
+Whether you're adding custom blocks, items, paintings, equipment, structures, or recipes, mDirt handles the complexity for you.
 
 ---
 
-## 📚 Wiki Contents
+## 🚀 Quick Start
 
-Explore the wiki using the links below:
-###### _These are currently placeholders and will be implemented in the future!_
+- 📥 **[Install mDirt](Installation)**  
+- 🛠️ **[Create Your First Project](Getting-Started)**  
+- 📦 **[Deploy Your Pack](Deploy-Project)**  
 
-### 🧰 Getting Started
-- [Installation Guide](Installation)
-* [Getting Started](Getting-Started)
+---
 
-### 🔧 Core Features
-* [Block Generator](Block-Generator)
-* [Item Generator](Item-Generator)
-* [Recipe Generator](Recipe-Generator)
-* [Painting Generator](Painting-Generator)
-* [Structure Generator](Structure-Generator)
-* [Equipment Generator](Equipment-Generator)
-* [Deploy a Project](Deploy-Project)
+## 🔧 Generators
 
-### 💬 Community & Support
-- [FAQs](FAQs)
-- [Known Issues](Known-Issues)
-- [Feature Requests](Feature-Requests)
-- [Contributing](Contributing)
+mDirt includes easy-to-use interfaces for:
+
+- 🧱 [Blocks](Block-Generator)  
+- 🧰 [Items](Item-Generator)  
+- 🧪 [Recipes](Recipe-Generator)  
+- 🖼️ [Paintings](Painting-Generator)  
+- 🏗️ [Structures](Structure-Generator)  
+- 🛡️ [Equipment](Equipment-Generator)  
+
+Each generator includes guided fields, built-in validation, and automatic resource pack integration.
+
+---
+
+## 📣 Get Involved
+
+- ❓ [FAQs](FAQs)  
+- 🐞 [Known Issues](Known-Issues)  
+- 🌟 [Feature Requests](Feature-Requests)  
+- 🤝 [Contributing](Contributing)  
 
 ---
 
@@ -51,3 +54,4 @@ Help shape mDirt by visiting the [Issues](https://github.com/Faith-and-Code-Tech
 
 > Happy Crafting,  
 > The **mDirt** Team 🧱✨
+© 2025 Faith & Code Technologies
