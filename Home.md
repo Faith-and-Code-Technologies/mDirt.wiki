@@ -52,6 +52,4 @@ Help shape mDirt by visiting the [Issues](https://github.com/Faith-and-Code-Tech
 
 ---
 
-> Happy Crafting,  
-> The **mDirt** Team 🧱✨
 © 2025 Faith & Code Technologies
