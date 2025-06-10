@@ -7,6 +7,11 @@ Whether you're adding custom blocks, items, paintings, equipment, structures, or
 
 ---
 
+### 🚧 This Wiki is in construction! 🚧
+If there is anything you feel we missed, create an [issue](https://github.com/Faith-and-Code-Technologies/mDirt/issues)!
+
+---
+
 ## 🚀 Quick Start
 
 - 📥 **[Install mDirt](Installation)**  
