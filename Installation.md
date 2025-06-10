@@ -27,4 +27,4 @@ Welcome to the **mDirt Installation Guide!** This page will help you get mDirt u
     - Check that your antivirus or firewall isn't blocking mDirt
 
 ## Next Steps
-After installation, check out the Getting Started guide to create your first datapack!
+After installation, check out the [Getting Started](Getting-Started) guide to create your first datapack!
