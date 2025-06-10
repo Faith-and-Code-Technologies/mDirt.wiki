@@ -17,12 +17,9 @@ Explore the wiki using the links below:
 
 ### 🧰 Getting Started
 - [Installation Guide](Installation)
-- [System Requirements](System-Requirements)
-- [First Launch & Setup](First-Launch)
+* [Getting-Started](Getting-Started)
 
 ### 🔧 Core Features
-* [Creating a New Project](Creating-Projects)
-* [How to use the File Editor](File-Editor)
 * [Block Generator](Block-Generator)
 * [Item Generator](Item-Generator)
 * [Recipe Generator](Recipe-Generator)
