@@ -17,7 +17,7 @@ Explore the wiki using the links below:
 
 ### 🧰 Getting Started
 - [Installation Guide](Installation)
-* [Getting-Started](Getting-Started)
+* [Getting Started](Getting-Started)
 
 ### 🔧 Core Features
 * [Block Generator](Block-Generator)
