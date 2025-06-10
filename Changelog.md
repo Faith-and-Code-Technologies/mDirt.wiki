@@ -1,105 +1,109 @@
 # mDirt v3.0 Changelog 🚀
 
-**⚠️ mDirt v2.x has been discontinued and will no longer be maintained.**
+**⚠️ v2.x has been discontinued and will no longer be maintained!**
 
-After a month and a half of development, **mDirt v3.0** is finally here!  
-This major update brings a completely overhauled UI, brand new features, better stability, and improved usability across the board.
-
----
-
-## ✨ Key Features
-
-- **🎨 UI Overhaul** – Sleek new design with modern layout and easier navigation  
-- **🏗️ Custom Structures** – Import `.nbt` files and configure generation rules  
-- **👕 Custom Equipment** – Add full armor sets (including horse armor!)
+mDirt v3.0, after a month and a half of development, has arrived!
+It comes with a complete UI overhaul, two new features, a new icon, a settings menu, and more!
+Have a look at the full changelog:
 
 ---
 
-## 🛠️ Editor Changes
+## Key Features ✨
 
-### 🧱 Structures  
-Add Minecraft `.nbt` files as structures directly in your datapack!  
-Just drag and drop the file, configure where and how it spawns, and you're done.
-
-### 🛡️ Equipment  
-Create entire custom armor sets with textures, models, durability, and stat settings.  
-Includes horse armor support and integrated recipe generation.
+- **UI Overhaul** 🎨 – Sleek new design with improved layout and usability
+- **Custom Structures** 🏗️ – Upload .nbt files and set spawn rules with ease
+- **Custom Equipment** 👕 – Add custom equipment sets, including horse armor
 
 ---
 
-## 💻 UI Changes
+## Editor Changes 🛠️
 
-### 🖱️ Drag & Drop  
-Drag in `.json`, `.png`, `.nbt`, and other supported files directly into the UI for fast importing.
+### Structures 🧱
+mDirt now has support for (rather simple) structures! Add a .nbt (generated inside of Minecraft), specify some details, and now you have your own structure!
 
-### 🎨 UI Overhaul  
-The entire interface has been redesigned for clarity and flow.  
-Menus, fields, and generators are now easier to use and better organized.
-
-### 🌗 Themes  
-mDirt now supports **custom themes**!  
-Includes built-in Dark and Light themes. Watch the JupiterDev YouTube tutorial to create your own.
-
-### 🎯 New Icon  
-A brand new program icon has been added.
-
-### ⚙️ Settings Menu  
-mDirt is now customizable! Adjust themes, behaviors, and more in the new **Settings** window.
+### Equipment 🕶️
+mDirt now allows custom ARMOR! Specify the Item textures, the model textures, and the armor points. Hit export, and your armor will be added to the game! Also supports horse armor!
+You can also create recipes for Equipment!
 
 ---
 
-## ⚙️ Backend Improvements
+## UI Changes 💻
 
-### 🧩 Jinja2 Templates  
-All generators now use **j2 templates**, making future updates more stable and easier to maintain.
+### Drag 'n Drop 🖱️
+Drag and drop .json, .png, .nbt, and more!
+No longer do you have to go searching through the depths of your computer for a file, simply drag it onto the interface and mDirt will use it!
 
-### 📁 Workspaces  
-Each project now lives in its own folder. You can return to any workspace to continue editing.  
-This replaces the old Import/Export system.
+### UI Overhaul 🎨  
+The entire UI has been fully overhauled to give it a sleek, modern look!  
+It is now easier than ever to use the app, and everything is now located in a more fluid position!
 
-### 🔄 Auto-Updater  
-mDirt now checks for updates automatically and prompts you to install them.  
-Just click yes, and the update installs and restarts the app for you!
+### Themes 🌗  
+A theme system has been added!  
+By default, mDirt comes with a **Dark** and **Light** theme, but it supports **CUSTOM themes**!  
+Check out the tutorial on the JupiterDev channel to find out how to build your own!
 
-### 📜 Full Rewrite  
-Nearly the entire backend has been rewritten from scratch, improving stability, speed, and maintainability.
+### Icon 🎯  
+The program has a new icon!
 
----
-
-## 📦 Behavior & UX
-
-- Prompt before closing with unsaved changes
-- Prompt before downloading version data
-- Improved status bar messages (e.g., saving, exporting)
+### Settings ⚙️
+No longer will mDirt be an uncustomizable mess!
+With the new Settings menu, customize the app to your heart's content!
 
 ---
 
-## 📃 Minecraft Version Support
+## Backend Changes ⚙️
 
-### ❌ Removed: `1.21.3`  
-Support for Minecraft 1.21.3 has been fully dropped and will not return.
+### j2 Templates 🧩  
+Each generator has now been fully revamped and streamlined to use **j2 templates** in order to make updating the generators seamless and very easy!
 
-### ✅ Added: `1.21.6`  
-Full support added for Minecraft 1.21.6.
+### Workspaces 📁  
+mDirt now uses **Workspaces**!  
+It will generate a folder each time you make a new project, and you can come back to edit it at any time!  
+Workspaces have replaced the broken, buggy **Import/Export** feature.
+
+### Auto Updater 🔄  
+No longer will you have to go searching GitHub pages to find the latest version of mDirt!  
+Now, when a new update is available, the program will ask if you would like to install it!  
+If you choose to do so, it will install the update and restart the app for you!  
+
+### Full Rewrite 📜
+Almost all of the backend of the program has been fully rewritten from the ground up, increasing stability and performance, and making future updates far quicker and smoother!.
+
+---
+
+## Behavior & UX 📦
+
+- A warning is shown when attempting to close with unsaved changes.
+- The program now asks before downloading new version data.
+- Improved status bar feedback for actions like saving and connecting.
 
 ---
 
-## 📈 Other Improvements
+## Minecraft Version Support 📃
 
-- 🧪 **Better testing** → faster and more stable future releases  
-- 📦 **Installer option** → choose between portable or installed version  
-- 🐛 **Bug fixes** → fixed many legacy issues from v2.x
+### Removed: 1.21.3 ❌
+Support for Minecraft 1.21.3 has been fully removed and will **not** return.
+
+### Added: 1.21.6 ✅
+Support for Minecraft 1.21.6 has been fully added, with all features working fully.
+
+---
+
+## Other Improvements 📦
+
+- 🧪 **Improved testing**:  
+  Future releases and Minecraft version support will roll out faster and with fewer bugs.
+- 📦 **Installer added**:  
+  You can now choose between a traditional installer or a portable version.
+- 🐛 **Bug fixes**:  
+  Fixed several issues from 2.x, improving stability across the board.
 
 ---
 
-## 👀 What's Next?
+## What's Next? 👀
 
-This was a massive update. [@TheJupiterDev](https://github.com/TheJupiterDev) poured over 100 hours into building v3.0, with [@JustJoshinDev](https://github.com/JustJoshinDev) leading UI and theme design.
-
-With v3.0 shipped, development will slow down for a short break — but don't worry, **maintenance updates will continue**.
-
-In the background, work has already begun on the next major phase:  
-**Complete support for everything Minecraft datapacks can do.**  
-It’s ambitious, and while there’s no release timeline yet, we're excited (and slightly exhausted) for what’s ahead.
-
----
+mDirt v3.0 was a huge milestone, and [@TheJupiterDev](https://github.com/TheJupiterDev) spent over a hundred hours working on this, not to mention [@JustJoshinDev](https://github.com/JustJoshinDev)'s work on the UI and themes.
+After a month and a half of work, the team will be taking a break from active development.
+Don't worry - maintenance updates will continue.
+In the background, we'll be slowly working on another huge update to add full support for everything included in Minecraft Datapacks. 
+It's a big undertaking, and while we don't have details or timelines yet, we're excited (if not a little tired) for what's ahead.
