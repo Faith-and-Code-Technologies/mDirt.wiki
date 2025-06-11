@@ -13,6 +13,9 @@
 * [Structure Generator](Structure-Generator)
 * [Equipment Generator](Equipment-Generator)
 
+## 👨‍💻 Development
+- [Minecraft Updates](Minecraft-Updates)
+
 ## 💬 Community & Support
 - [What is mDirt?](About)
 - [Changelog](Changelog)
