@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 # How to Add New Feature Types (Elements) to mDirt
+=======
+# 🚧 This page is under construction and very unfinished 🚧
+>>>>>>> 05887f0dbe0f583e614c246d141a3de48df1dd62
 
 Expanding mDirt with new Minecraft feature types (like Biomes, Advancements, etc.) lets you grow the app’s capabilities and support more kinds of content.  
 This guide walks you through the process of adding a new element type to mDirt.
