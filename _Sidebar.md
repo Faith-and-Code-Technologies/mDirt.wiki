@@ -15,6 +15,7 @@
 
 ## 👨‍💻 Development
 - [Minecraft Updates](Minecraft-Updates)
+- [New Features](New-Features)
 
 ## 💬 Community & Support
 - [What is mDirt?](About)
