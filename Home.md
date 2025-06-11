@@ -31,8 +31,7 @@ mDirt includes easy-to-use interfaces for:
 - 🏗️ [Structures](Structure-Generator)  
 - 🛡️ [Equipment](Equipment-Generator)  
 
-Each generator includes guided fields, built-in validation, and automatic resource pack integration.
-
+Each generator includes guided fields, and built-in validation.
 ---
 
 ## 📣 Get Involved
