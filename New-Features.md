@@ -105,4 +105,4 @@ In `App.generate`, pass `self.{element}` into the generator
 
 ## Step 3: Create the Generator
 
-🚧 This page is incomplete! 🚧
+🚧 This page is incomplete! Please submit a PR adding onto it! 🚧
